@@ -1,0 +1,155 @@
+import { Scholarship, Application, FinancialAidInfo, Notification, User } from "@/types";
+
+export const demoUsers: User[] = [
+  { id: "admin-1", name: "Dr. Sarah Mitchell", email: "admin@scholaraid.edu", role: "admin" },
+  { id: "student-1", name: "Alex Johnson", email: "alex@student.edu", role: "student" },
+  { id: "student-2", name: "Maria Garcia", email: "maria@student.edu", role: "student" },
+];
+
+export const scholarships: Scholarship[] = [
+  {
+    id: "sch-1",
+    title: "STEM Excellence Award",
+    description: "For outstanding students pursuing degrees in Science, Technology, Engineering, or Mathematics. This scholarship recognizes academic achievement and innovation potential.",
+    eligibility: "GPA 3.5+, STEM major, Full-time student",
+    amount: 10000,
+    deadline: "2026-04-15",
+    provider: "National Science Foundation",
+    category: "STEM",
+    createdAt: "2026-01-10",
+  },
+  {
+    id: "sch-2",
+    title: "Community Leadership Grant",
+    description: "Awarded to students who have demonstrated exceptional community service and leadership skills through volunteer work and extracurricular activities.",
+    eligibility: "100+ volunteer hours, Leadership role",
+    amount: 5000,
+    deadline: "2026-03-30",
+    provider: "Community Foundation",
+    category: "Leadership",
+    createdAt: "2026-01-15",
+  },
+  {
+    id: "sch-3",
+    title: "Arts & Humanities Fellowship",
+    description: "Supporting creative students in fine arts, literature, music, and humanities disciplines. Portfolio submission required.",
+    eligibility: "Arts/Humanities major, Portfolio required",
+    amount: 7500,
+    deadline: "2026-05-01",
+    provider: "Arts Council International",
+    category: "Arts",
+    createdAt: "2026-01-20",
+  },
+  {
+    id: "sch-4",
+    title: "First-Generation Scholar Award",
+    description: "Dedicated to supporting first-generation college students in achieving their educational goals and breaking barriers.",
+    eligibility: "First-generation college student",
+    amount: 8000,
+    deadline: "2026-04-20",
+    provider: "Education Equity Alliance",
+    category: "Diversity",
+    createdAt: "2026-02-01",
+  },
+  {
+    id: "sch-5",
+    title: "Global Studies Scholarship",
+    description: "For students pursuing international studies, foreign languages, or global affairs with plans to contribute to cross-cultural understanding.",
+    eligibility: "International Studies major, 3.0+ GPA",
+    amount: 6000,
+    deadline: "2026-06-01",
+    provider: "World Education Fund",
+    category: "International",
+    createdAt: "2026-02-05",
+  },
+  {
+    id: "sch-6",
+    title: "Women in Technology Scholarship",
+    description: "Empowering women pursuing careers in technology fields. Open to undergraduate and graduate students.",
+    eligibility: "Female-identifying, CS/IT major",
+    amount: 12000,
+    deadline: "2026-03-15",
+    provider: "TechForward Foundation",
+    category: "STEM",
+    createdAt: "2026-02-10",
+  },
+];
+
+export const applications: Application[] = [
+  {
+    id: "app-1",
+    studentId: "student-1",
+    studentName: "Alex Johnson",
+    studentEmail: "alex@student.edu",
+    scholarshipId: "sch-1",
+    scholarshipTitle: "STEM Excellence Award",
+    status: "under_review",
+    submittedAt: "2026-02-10",
+    documents: ["transcript.pdf", "recommendation.pdf"],
+    essay: "My passion for STEM began in high school...",
+  },
+  {
+    id: "app-2",
+    studentId: "student-1",
+    studentName: "Alex Johnson",
+    studentEmail: "alex@student.edu",
+    scholarshipId: "sch-2",
+    scholarshipTitle: "Community Leadership Grant",
+    status: "approved",
+    submittedAt: "2026-02-05",
+    documents: ["volunteer_log.pdf"],
+  },
+  {
+    id: "app-3",
+    studentId: "student-2",
+    studentName: "Maria Garcia",
+    studentEmail: "maria@student.edu",
+    scholarshipId: "sch-4",
+    scholarshipTitle: "First-Generation Scholar Award",
+    status: "submitted",
+    submittedAt: "2026-02-18",
+    documents: ["personal_statement.pdf", "transcript.pdf"],
+  },
+];
+
+export const financialAidInfos: FinancialAidInfo[] = [
+  {
+    id: "fai-1",
+    title: "Spring 2026 FAFSA Deadline Reminder",
+    description: "All students must complete their FAFSA by March 1, 2026 to be considered for federal financial aid packages for the upcoming academic year.",
+    updatedAt: "2026-02-15",
+  },
+  {
+    id: "fai-2",
+    title: "New Work-Study Positions Available",
+    description: "The Office of Financial Aid has partnered with campus departments to offer 50 new work-study positions for qualifying students.",
+    updatedAt: "2026-02-12",
+  },
+];
+
+export const notifications: Notification[] = [
+  {
+    id: "notif-1",
+    userId: "student-1",
+    message: "Your application for Community Leadership Grant has been approved! 🎉",
+    read: false,
+    createdAt: "2026-02-20",
+    type: "status_change",
+  },
+  {
+    id: "notif-2",
+    userId: "student-1",
+    message: "Deadline approaching: STEM Excellence Award — April 15, 2026",
+    read: false,
+    createdAt: "2026-02-19",
+    type: "deadline",
+  },
+  {
+    id: "notif-3",
+    userId: "student-1",
+    message: "New announcement: Spring 2026 FAFSA Deadline Reminder",
+    read: true,
+    createdAt: "2026-02-15",
+    type: "announcement",
+  },
+];
